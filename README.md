@@ -77,6 +77,8 @@ sudo /app/stage/install_java.sh
 \#Application server installation  
 5) Run tomcat installation script
 ```
+sudo systemctl stop firewalld
+sudo systemctl disable firewalld
 sudo /app/stage/install_tomcat.sh
 ```
 \#Verify application server running  
